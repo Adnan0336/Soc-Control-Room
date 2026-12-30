@@ -33,3 +33,11 @@ Click **Connect Data** in the bottom dock of the dashboard (or copy `config.exam
 ## Sharing Safely
 
 Before sharing your copy with others, delete `config.json` and `data/` so you do not accidentally include your Wazuh credentials or private alert history.
+
+## Deploying to Vercel (Static Web Demo)
+
+This repository includes `vercel.json` pre-configured to serve `web/`:
+
+1. Push the folder to your GitHub repo (`soc-control-room`).
+2. Import the repo into **Vercel** and click **Deploy** (no build command or framework preset needed).
+3. On Vercel, visitors get the full interactive dashboard with **Demo Simulation**, **Attack Scenarios**, and private in-browser **Import JSON/CSV**. For live Wazuh API, log file tailing, or local host sockets, users simply download the repo and run `soc_server.py` locally.
